@@ -1,4 +1,4 @@
-# Selenium SauceDemo Automation Assignment
+# Selenium SauceDemo Automation Project
 
 Automated UI test suite for **[saucedemo.com](https://www.saucedemo.com/)** built with
 **Selenium WebDriver 4**, **JUnit 5**, and **Maven**, using the **Page Object Model (POM)**
